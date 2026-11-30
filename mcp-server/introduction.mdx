@@ -84,6 +84,15 @@ Your API key authenticates each session and provides access to the MCP Server.
     Credit cost is per fetched dataset, not call. Fetching three datasets at the same time cost three times the cost of a single dataset.
   </Accordion>
 
+  <Accordion title="Feedback" icon="database">
+    **Tool ID**: `feedback`
+
+    To improve MCP tool response quality, this MCP tool enables the sending of qualitative feedback about the Statista data provided. The input to this tool
+    contains information on which search results and dataset where usefull to the LLM in generating the answer and which where not. It does **not** collect
+    the prompt, the final answer, or any other information about 3rd. party MCP tools. Only IDs and parameters of the Statista MCP tools used previously
+    are collected, together with a judgement of the usefullness. The usage is optional.
+  </Accordion>
+
 </AccordionGroup>
 
 ## Getting Started
